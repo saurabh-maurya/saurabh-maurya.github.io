@@ -50,16 +50,14 @@
       burger.getAttribute("aria-expanded") === "true" ? closeMenu() : openMenu();
     });
     menu.querySelectorAll("a").forEach(function (a) { a.addEventListener("click", closeMenu); });
-    document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeMenu(); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !menu.hasAttribute("hidden")) { closeMenu(); burger.focus(); } });
   }
 
   /* ---------------- Scroll reveals ---------------- */
   var revealTargets = Array.prototype.slice.call(document.querySelectorAll("[data-reveal]"));
-  var heroTitle = document.querySelector(".hero__title");
-  if (heroTitle) revealTargets.push(heroTitle);
 
   // Stagger index among direct-sibling reveal groups (list items etc.)
-  document.querySelectorAll(".problem__list, .svc, .bento, .metrics, .tech__grid, .steps, .quotes__track").forEach(function (group) {
+  document.querySelectorAll(".problem__list, .svc, .bento, .tech__grid, .steps, .quotes__track").forEach(function (group) {
     var kids = group.querySelectorAll("[data-reveal]");
     kids.forEach(function (k, i) { k.style.setProperty("--i", i); });
   });
@@ -81,7 +79,7 @@
     revealTargets.forEach(function (el) { io.observe(el); });
 
     // Failsafe: if the observer never fires (edge-case browsers, throttled tabs),
-    // force everything visible after a short delay so the page is never blank.
+    // settle everything into place after a short delay.
     setTimeout(function () {
       revealTargets.forEach(function (el) {
         if (!el.classList.contains("in")) { el.classList.add("in"); io.unobserve(el); }

@@ -4,13 +4,15 @@ A premium, brutalist + modern digital marketing site for Saurabh Maurya's techno
 consulting practice offering AI, web, and mobile app consulting and development. Built
 with plain HTML5, CSS3, and vanilla JavaScript. No frameworks, no build step.
 
-> Search the codebase for `TODO` to swap in the real contact email, social links,
-> testimonials, and client logos before going live.
+> Before launch: review the draft `privacy.html` and `terms.html`.
 
 ## Structure
 
 ```text
 index.html            Single-page site (semantic sections)
+privacy.html          Privacy policy (draft, noindex)
+terms.html            Terms (draft, noindex)
+case-study.html       Redirect to the homepage
 css/
   style.css           Design tokens, layout, components (light + dark)
   animations.css      Reveal states, marquee, reduced-motion overrides
@@ -41,9 +43,9 @@ js/
 ## Editing
 
 - **Brand:** the site is branded "Saurabh Maurya" (nav, hero, footer, `<title>`, meta).
-- **Contact:** replace the `mailto:hello@saurabhmaurya.com` placeholders and footer links.
+- **Booking:** every booking button links to https://calendly.com/saurabh-maurya/30min.
+- **Contact:** the address is hello@mauryasaurabh.com (contact section, footer, JSON-LD, legal pages).
 - **Accent color:** change `--accent` in `css/style.css` (light and dark blocks).
-- **Metrics** in the Work section are marked "Illustrative outcomes." Replace with real data.
 
 ## Running
 
