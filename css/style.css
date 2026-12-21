@@ -17,26 +17,26 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
 
 /* ---------- Tokens : LIGHT MAXIMALIST (locked) ---------- */
 :root {
-  --bg:            #ece3cf;   /* clean beige */
-  --bg-2:          #e3d6ba;
-  --surface:       #f6efdd;
-  --ink:           #16120b;   /* warm black */
-  --ink-soft:      #55503f;
-  --ink-faint:     #635b49;
-  --line:          rgba(22,18,11,0.20);
-  --line-strong:   #16120b;
+  --bg:            #f8f6f1;   /* warm ivory */
+  --bg-2:          #eeeae0;
+  --surface:       #ffffff;
+  --ink:           #0b1f3a;   /* deep navy */
+  --ink-soft:      #44526a;
+  --ink-faint:     #5a6679;
+  --line:          rgba(11,31,58,0.16);
+  --line-strong:   #0b1f3a;
 
-  --accent:        #ff5a00;   /* orange (primary) */
-  --accent-2:      #ff7c33;
-  --accent-ink:    #17100a;   /* near-black text on orange */
-  --accent-deep:   #a03600;   /* burnt orange, for text on cream */
-  --pop:           #ff5a00;   /* orange */
-  --pop-ink:       #17100a;
-  --pop-2:         #ff5a00;   /* orange */
-  --pop-2-ink:     #17100a;
+  --accent:        #c9a54e;   /* gold (primary) */
+  --accent-2:      #d9b866;
+  --accent-ink:    #0b1f3a;   /* navy text on gold */
+  --accent-deep:   #7d5a0e;   /* deep gold, for text on ivory */
+  --pop:           #c9a54e;
+  --pop-ink:       #0b1f3a;
+  --pop-2:         #c9a54e;
+  --pop-2-ink:     #0b1f3a;
 
-  --grid-line:     rgba(22,18,11,0.08);
-  --dot:           rgba(22,18,11,0.06);
+  --grid-line:     rgba(11,31,58,0.08);
+  --dot:           rgba(11,31,58,0.06);
 
   --maxw: 1400px;
   --pad: clamp(1.15rem, 4vw, 3.5rem);
@@ -52,9 +52,9 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   --shadow-accent: 8px 8px 0 var(--accent);
   --shadow-pop:    8px 8px 0 var(--pop);
 
-  --f-display: "Space Grotesk", system-ui, sans-serif;
-  --f-body: "Inter Tight", system-ui, sans-serif;
-  --f-mono: "Space Mono", ui-monospace, monospace;
+  --f-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --f-body: "Inter", system-ui, -apple-system, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, monospace;
 
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-back: cubic-bezier(0.34, 1.56, 0.64, 1);
@@ -266,7 +266,7 @@ em { font-style: italic; color: var(--accent); }
   padding-bottom: 0.85rem; margin-bottom: auto;
   border-bottom: var(--bw) solid var(--line);
 }
-.problem__list li:hover .idx { color: var(--accent-2); border-bottom-color: rgba(236,227,207,0.28); }
+.problem__list li:hover .idx { color: var(--accent-2); border-bottom-color: rgba(255,255,255,0.25); }
 .problem__answer {
   margin-top: 3rem; font-family: var(--f-display); font-weight: 500;
   font-size: clamp(1.4rem, 1rem + 2.2vw, 2.6rem); line-height: 1.12;
@@ -671,9 +671,9 @@ main, .footer { position: relative; z-index: 1; }
 .bento__cell--accent { background: var(--accent); color: var(--accent-ink); }
 .bento__cell--accent:hover { background: var(--accent); }
 .bento__cell--pop { background: var(--pop); color: var(--pop-ink); }
-.bento__cell--pop p { color: rgba(13,13,12,0.82); }
+.bento__cell--pop p { color: rgba(11,31,58,0.82); }
 .bento__cell--pop2 { background: var(--pop-2); color: var(--pop-2-ink); }
-.bento__cell--pop2 p { color: rgba(13,13,12,0.82); }
+.bento__cell--pop2 p { color: rgba(11,31,58,0.82); }
 
 /* Metrics: spaced cards, bold alternating numbers */
 .metrics { gap: clamp(1rem, 2vw, 1.5rem); background: none; border: none; }
@@ -745,11 +745,11 @@ main, .footer { position: relative; z-index: 1; }
    Page stays light paper; card surfaces flip to near-black.
    ========================================================= */
 :root {
-  --card:         #100e0a;   /* black box */
-  --card-2:       #1c1912;
+  --card:         #0b1f3a;   /* navy box */
+  --card-2:       #132c4f;
   --card-ink:     #ffffff;    /* white details */
-  --card-soft:    #cbc7bf;    /* soft white body */
-  --accent-bright:#ff7a2e;    /* orange details on black */
+  --card-soft:    #c5cedc;    /* soft white body */
+  --accent-bright:#e2c374;    /* gold details on navy */
 }
 
 /* WHY / bento: neutral cells go dark, color pops stay */
@@ -786,7 +786,7 @@ main, .footer { position: relative; z-index: 1; }
 
 /* Case study: dark step cards */
 .case { background: var(--ink); }
-.case__step { background: var(--card); color: var(--card-ink); border-right-color: rgba(244,242,236,0.16); }
+.case__step { background: var(--card); color: var(--card-ink); border-right-color: rgba(255,255,255,0.14); }
 .case__step p { color: var(--card-ink); }
 .case__label { color: var(--accent-bright); }
 .case__step:last-child { background: var(--card-2); color: var(--card-ink); }
@@ -796,7 +796,7 @@ main, .footer { position: relative; z-index: 1; }
 /* Technology: dark columns */
 .tech__col { background: var(--card); color: var(--card-ink); }
 .tech__col h3 { color: var(--accent-bright); }
-.tech__chips li { border-color: rgba(244,242,236,0.28); color: var(--card-ink); }
+.tech__chips li { border-color: rgba(255,255,255,0.22); color: var(--card-ink); }
 .tech__chips li:hover { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
 
 /* =========================================================
@@ -876,7 +876,7 @@ body::after {
 .svc__tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.2rem; }
 .svc__tags li {
   font-family: var(--f-mono); font-size: 0.7rem; letter-spacing: 0.02em; text-transform: uppercase;
-  padding: 0.35rem 0.6rem; border: var(--bw) solid rgba(244,242,236,0.28); color: var(--card-ink);
+  padding: 0.35rem 0.6rem; border: var(--bw) solid rgba(255,255,255,0.22); color: var(--card-ink);
   transition: background 0.2s, color 0.2s, border-color 0.2s;
 }
 .svc__tags li:hover { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
@@ -1134,3 +1134,57 @@ body::after {
 @media (max-width: 860px) {
   .founder__body { display: block; }
 }
+
+/* Navy + gold: the dark sections read as one deep navy, gold only for highlights */
+.cta { background: var(--ink); }
+.btn--primary { font-weight: 700; }
+.hero__title em::after { background: var(--accent); }
+
+/* =========================================================
+   TYPE: serif headlines (luxe), clean sans for reading (tech),
+   mono only for small numbers. Sentence case instead of shouting caps.
+   ========================================================= */
+body { font-size: clamp(1rem, 0.97rem + 0.18vw, 1.08rem); line-height: 1.6; }
+.h2, .hero__title, .cta__title, .aud__pain, .svc__name, .step__title, .bento__cell h3,
+.quote blockquote, .safe__grid h3, .also__list h4, .call__list li, .founder__lead, .problem__answer,
+.topic__lead, .topic__end h2, .legal__body h2, .faq__item summary, .wordmark {
+  font-family: var(--f-display); font-optical-sizing: auto;
+}
+.h2 { font-weight: 600; letter-spacing: -0.02em; line-height: 1.06; }
+.hero__title, .cta__title {
+  text-transform: none; font-weight: 600; letter-spacing: -0.025em; line-height: 1.02;
+}
+.hero__title { font-size: clamp(2.5rem, 1.2rem + 4.4vw, 5.2rem); }
+.hero__title em { font-style: italic; font-weight: 500; color: var(--accent-deep); }
+.hero__title em::after { height: 3px; bottom: 0.02em; background: var(--accent); }
+.cta__title { font-size: clamp(2.3rem, 1rem + 5.5vw, 5.4rem); max-width: 18ch; }
+.cta__title, .cta .h2 { color: #ffffff; }
+.wordmark { font-weight: 600; text-transform: none; letter-spacing: -0.01em; font-size: 1.15rem; }
+.founder__lead, .call__list li, .topic__lead { font-weight: 500; letter-spacing: -0.01em; }
+.aud__pain, .safe__grid h3, .svc__name, .step__title, .also__list h4 { font-weight: 600; letter-spacing: -0.01em; }
+.faq__item summary { font-weight: 500; }
+.quote blockquote { font-weight: 400; font-style: italic; }
+.quote__name { font-family: var(--f-body); }
+
+/* Buttons and labels: calm sentence case, no typewriter caps */
+.btn {
+  font-family: var(--f-body); text-transform: none; letter-spacing: 0;
+  font-weight: 600; font-size: 0.95rem;
+}
+.btn--sm { font-size: 0.85rem; }
+.btn--lg { font-size: 1.02rem; }
+.nav__links a { font-family: var(--f-body); font-size: 0.9rem; letter-spacing: 0; color: var(--ink-soft); }
+.eyebrow, .aud__role, .aud__get span, .also__title, .case__label, .footer__col h3, .trustbar__lead, .hero__assure,
+.cta__reassure, .founder__role, .metric__label, .founder__stats .lbl, .tech__col h3 {
+  font-family: var(--f-body); font-weight: 600; letter-spacing: 0.14em;
+}
+.eyebrow { font-size: 0.74rem; color: var(--ink-soft); }
+.hero__assure { letter-spacing: 0.02em; font-weight: 500; text-transform: none; font-size: 0.86rem; }
+.svc__line { font-family: var(--f-body); font-style: italic; letter-spacing: 0; font-size: 0.95rem; }
+.svc__tags li { font-family: var(--f-body); letter-spacing: 0.04em; }
+.founder__reply, .quote__role { font-family: var(--f-body); }
+.footer__bottom { font-family: var(--f-body); }
+.founder__stats .num { font-family: var(--f-display); font-weight: 600; color: var(--accent-deep); }
+.mobile-menu__nav .btn { font-family: var(--f-body); }
+.hero__photo figcaption, .founder__photo figcaption { font-family: var(--f-body); font-weight: 600; letter-spacing: 0.1em; }
+.hero__title em { white-space: nowrap; }

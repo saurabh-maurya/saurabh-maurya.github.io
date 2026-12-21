@@ -21,7 +21,7 @@
 
   // Palette is locked to the light maximalist theme (orange / black / cream).
   function palette() {
-    return { accent: css("--accent", "#ff5a00"), ink: "22,18,11", dark: false };
+    return { accent: css("--accent", "#c9a54e"), ink: "11,31,58", dark: false };
   }
 
   function hexToRgb(hex) {
@@ -29,7 +29,7 @@
     if (hex.charAt(0) === "#") hex = hex.slice(1);
     if (hex.length === 3) hex = hex[0] + hex[0] + hex[1] + hex[1] + hex[2] + hex[2];
     var n = parseInt(hex, 16);
-    if (isNaN(n)) return "255,90,0";
+    if (isNaN(n)) return "201,165,78";
     return ((n >> 16) & 255) + "," + ((n >> 8) & 255) + "," + (n & 255);
   }
 
