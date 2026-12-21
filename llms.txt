@@ -8,6 +8,11 @@
 - AI Consulting & Solutions: AI strategy, intelligent automation, AI assistants, knowledge systems and AI integration.
 - Web Application Development, Mobile App Development, System Architecture Design, Technology Consulting, and AI Code Rescue & Cleanup.
 
+## Pages
+
+- AI consulting: https://mauryasaurabh.com/ai-consulting.html
+- AI cost optimization: https://mauryasaurabh.com/ai-cost-optimization.html
+
 ## Contact
 
 - Website: https://mauryasaurabh.com/

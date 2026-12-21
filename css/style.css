@@ -974,3 +974,22 @@ body::after {
   .cta__write { text-align: center; }
   .footer__col:last-child { grid-column: span 2; }
 }
+
+/* Topic pages (AI consulting, AI cost optimization) */
+.topic__crumbs { font-family: var(--f-mono); font-size: 0.78rem; color: var(--ink-soft); margin-bottom: 1.4rem; }
+.topic__crumbs a { text-decoration: underline; text-underline-offset: 3px; }
+.topic .h2 { max-width: 22ch; }
+.topic__lead { font-family: var(--f-display); font-weight: 500; font-size: clamp(1.1rem, 1rem + 0.7vw, 1.45rem); line-height: 1.35; max-width: 52ch; }
+.topic__cta { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.4rem; margin: 2rem 0 1rem; color: var(--ink-soft); }
+.topic__cta span a { color: var(--accent-deep); text-decoration: underline; text-underline-offset: 3px; }
+.topic__list { border-top: var(--bw) solid var(--ink); }
+.topic__list li { position: relative; padding: 0.8rem 0 0.8rem 1.8rem; border-bottom: var(--bw) solid var(--line); }
+.topic__list li::before { content: ""; position: absolute; left: 0; top: 1.2rem; width: 10px; height: 10px; background: var(--accent); box-shadow: 2px 2px 0 var(--ink); }
+.topic .faq__item summary { font-size: 1.1rem; }
+.topic__end { margin-top: 3.5rem; background: var(--ink); color: var(--bg); padding: clamp(1.8rem, 4vw, 3rem); border: var(--bw) solid var(--ink); box-shadow: var(--shadow-accent); max-width: 68ch; }
+.topic__end h2 { font-family: var(--f-display); font-size: clamp(1.6rem, 1rem + 2vw, 2.4rem); line-height: 1.05; }
+.topic__end p { margin: 0.6rem 0 1.4rem; color: color-mix(in srgb, var(--bg) 80%, transparent); }
+.topic__end :focus-visible { outline-color: var(--accent); }
+.footer__legal { flex-wrap: wrap; }
+.svc__name a { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.svc__row :focus-visible { outline-color: var(--accent); }
