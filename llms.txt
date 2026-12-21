@@ -1,0 +1,17 @@
+# Saurabh Maurya
+
+> Saurabh Maurya is an AI consultant, Lead AI Engineer and AI Architect. He helps companies with live AI products lower their AI running costs and build AI infrastructure that scales. Clients work directly with him.
+
+## Services
+
+- AI Cost & Infrastructure: finding where AI spend goes, choosing the right model for each task, and setting up caching, monitoring and infrastructure that can grow.
+- AI Consulting & Solutions: AI strategy, intelligent automation, AI assistants, knowledge systems and AI integration.
+- Web Application Development, Mobile App Development, System Architecture Design, Technology Consulting, and AI Code Rescue & Cleanup.
+
+## Contact
+
+- Website: https://mauryasaurabh.com/
+- Book a free 30-minute AI consultation: https://calendly.com/saurabh-maurya/30min
+- Email: hello@mauryasaurabh.com
+- LinkedIn: https://www.linkedin.com/in/saurabhmaurya-/
+- GitHub: https://github.com/saurabh-maurya
