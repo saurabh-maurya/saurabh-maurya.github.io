@@ -1049,3 +1049,9 @@ body::after {
 @media (max-width: 720px) {
   .svc { grid-template-columns: 1fr; }
 }
+.founder__reply a { color: var(--accent-deep); text-decoration: underline; text-underline-offset: 3px; font-weight: 700; }
+.about__grid { display: grid; grid-template-columns: minmax(220px, 300px) 1fr; gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; margin-bottom: 1rem; }
+.about__photo { max-width: 300px; }
+.about__grid .h2 { margin-bottom: 0; }
+@media (max-width: 720px) { .about__grid { grid-template-columns: 1fr; } .about__photo { max-width: 240px; } }
+.about__grid .founder__role { margin-bottom: 0.4rem; }

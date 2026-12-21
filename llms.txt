@@ -10,6 +10,7 @@
 
 ## Pages
 
+- About Saurabh Maurya: https://mauryasaurabh.com/about.html
 - AI consulting: https://mauryasaurabh.com/ai-consulting.html
 - AI cost optimization: https://mauryasaurabh.com/ai-cost-optimization.html
 
