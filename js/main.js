@@ -57,7 +57,7 @@
   var revealTargets = Array.prototype.slice.call(document.querySelectorAll("[data-reveal]"));
 
   // Stagger index among direct-sibling reveal groups (list items etc.)
-  document.querySelectorAll(".problem__list, .svc, .bento, .tech__grid, .steps, .quotes__track").forEach(function (group) {
+  document.querySelectorAll(".aud__grid, .svc, .bento, .tech__grid, .steps, .quotes__track").forEach(function (group) {
     var kids = group.querySelectorAll("[data-reveal]");
     kids.forEach(function (k, i) { k.style.setProperty("--i", i); });
   });

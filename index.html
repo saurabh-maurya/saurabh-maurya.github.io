@@ -169,10 +169,10 @@
       </a>
 
       <nav class="nav__links" aria-label="Primary">
+        <a href="#who">Who it's for</a>
         <a href="#services">Services</a>
-        <a href="#approach">Approach</a>
+        <a href="#work">Method</a>
         <a href="#about">About</a>
-        <a href="#work">Work</a>
         <a href="#faq">FAQ</a>
       </nav>
 
@@ -188,6 +188,7 @@
   <!-- Mobile menu -->
   <div class="mobile-menu" id="mobile-menu" hidden>
     <nav class="mobile-menu__nav" aria-label="Mobile">
+      <a href="#who">Who it's for</a>
       <a href="#services">Services</a>
       <a href="#approach">Approach</a>
       <a href="#about">About</a>
@@ -224,9 +225,9 @@
             <a class="btn btn--ghost magnetic" href="#services">Explore my services</a>
           </div>
 
-          <div class="hero__flow" aria-hidden="true">
-            <span>AI</span><i></i><span>Web</span><i></i><span>Mobile</span><i></i><span>Business</span>
-          </div>
+          <p class="hero__flow">
+            <span>For CEOs</span><i aria-hidden="true"></i><span>Founders</span><i aria-hidden="true"></i><span>CTOs</span>
+          </p>
         </div>
 
         <figure class="hero__photo" data-reveal>
@@ -239,56 +240,58 @@
     <!-- ===================== TRUST BAR (social proof) ===================== -->
     <section class="trustbar" aria-label="Clients I have worked with">
       <div class="container">
-        <p class="trustbar__lead" data-reveal>Trusted by teams building AI, web, and mobile products</p>
+        <p class="trustbar__lead" data-reveal>Clients I have worked with</p>
         <ul class="logos" role="list" data-reveal>
-          <li class="logo" aria-label="Verdant Motors">
-            <span>Verdant Motors</span>
+          <li class="logo">
+            <a href="https://verdantmotors.com/" target="_blank" rel="noopener">Verdant Motors<span class="visually-hidden"> (opens in a new tab)</span></a>
           </li>
-          <li class="logo" aria-label="Alien Bikes">
-            <span>Alien Bikes</span>
+          <li class="logo">
+            <a href="https://alien-bikes.com/" target="_blank" rel="noopener">Alien Bikes<span class="visually-hidden"> (opens in a new tab)</span></a>
           </li>
-          <li class="logo" aria-label="Abstract Ambition">
+          <li class="logo">
             <span>Abstract Ambition</span>
           </li>
-          <li class="logo" aria-label="Sumit Legal Associates">
+          <li class="logo">
             <span>Sumit Legal Associates</span>
           </li>
-          <li class="logo" aria-label="Vakeel AI">
-            <span>Vakeel AI</span>
+          <li class="logo">
+            <a href="https://vakeelai.com/" target="_blank" rel="noopener">Vakeel AI<span class="visually-hidden"> (opens in a new tab)</span></a>
           </li>
-          <li class="logo" aria-label="Vorteconn">
-            <span>Vorteconn</span>
+          <li class="logo">
+            <a href="https://vorteconn.com/" target="_blank" rel="noopener">Vorteconn<span class="visually-hidden"> (opens in a new tab)</span></a>
           </li>
-          <li class="logo" aria-label="SuperVidya">
-            <span>SuperVidya</span>
+          <li class="logo">
+            <a href="https://supervidya.com/" target="_blank" rel="noopener">SuperVidya<span class="visually-hidden"> (opens in a new tab)</span></a>
           </li>
         </ul>
       </div>
     </section>
 
-    <!-- ===================== PROBLEM ===================== -->
-    <section class="section problem" aria-labelledby="problem-title">
+    <!-- ===================== WHO IT'S FOR ===================== -->
+    <section class="section aud" id="who" aria-labelledby="who-title">
       <div class="container">
-        <div class="problem__head">
-          <h2 class="h2 problem__title" id="problem-title" data-reveal>
-            Technology should solve problems. Not create more.
-          </h2>
+        <div class="section__head">
+          <p class="eyebrow" data-reveal>Who I work with</p>
+          <h2 class="h2" id="who-title" data-reveal>Built for the people who sign off on AI spend.</h2>
         </div>
-
-        <ul class="problem__list" role="list">
-          <li data-reveal><span class="idx">01</span>Too much manual, repetitive work</li>
-          <li data-reveal><span class="idx">02</span>Outdated digital systems</li>
-          <li data-reveal><span class="idx">03</span>Slow product development</li>
-          <li data-reveal><span class="idx">04</span>Disconnected applications</li>
-          <li data-reveal><span class="idx">05</span>Difficulty adopting AI</li>
-          <li data-reveal><span class="idx">06</span>Poor customer experiences</li>
-          <li data-reveal><span class="idx">07</span>Tech decisions without a strategy</li>
-        </ul>
-
-        <p class="problem__answer" data-reveal>
-          I simplify technology, identify what matters, and build solutions around
-          <strong>your business goals.</strong>
-        </p>
+        <div class="aud__grid">
+          <article class="aud__card" data-reveal>
+            <span class="aud__role">For CEOs</span>
+            <h3 class="aud__pain">Your AI bill keeps growing, and nobody can say exactly why.</h3>
+            <p class="aud__get"><span>What you get</span>A clear picture of where your AI spend goes, explained in business terms, and a plan to bring it down.</p>
+          </article>
+          <article class="aud__card" data-reveal>
+            <span class="aud__role">For founders</span>
+            <h3 class="aud__pain">Every new customer adds to what your AI costs to run.</h3>
+            <p class="aud__get"><span>What you get</span>A practical plan to lower running costs while you keep shipping. You own all the code and IP from day one.</p>
+          </article>
+          <article class="aud__card" data-reveal>
+            <span class="aud__role">For CTOs</span>
+            <h3 class="aud__pain">Your team is busy shipping features, not tuning model costs.</h3>
+            <p class="aud__get"><span>What you get</span>The right model for each task, plus caching, monitoring and infrastructure that can grow, set up by the engineer who builds it.</p>
+          </article>
+        </div>
+        <p class="aud__cta" data-reveal>Sound familiar? <a class="btn btn--primary magnetic" href="https://calendly.com/saurabh-maurya/30min">Book a free 30-minute call</a></p>
       </div>
     </section>
 
@@ -297,7 +300,7 @@
       <div class="container">
         <div class="section__head">
           <p class="eyebrow" data-reveal>What I do</p>
-          <h2 class="h2" id="services-title" data-reveal>Services built around business value.</h2>
+          <h2 class="h2" id="services-title" data-reveal>Lower AI costs first. Everything else when you need it.</h2>
         </div>
 
         <div class="svc" role="list">
@@ -402,122 +405,6 @@
       </div>
     </section>
 
-    <!-- ===================== APPROACH / HOW I WORK ===================== -->
-    <section class="section approach" id="approach" aria-labelledby="approach-title">
-      <div class="container approach__grid">
-        <div class="approach__aside">
-          <p class="eyebrow" data-reveal>How I work</p>
-          <h2 class="h2" id="approach-title" data-reveal>A clear path from idea to growth.</h2>
-          <div class="approach__progress" aria-hidden="true">
-            <span class="approach__progress-bar" id="approach-bar"></span>
-          </div>
-          <p class="approach__now" aria-hidden="true"><span id="approach-now">01</span> / 04</p>
-        </div>
-
-        <ol class="steps" id="steps">
-          <li class="step" data-step="01" data-reveal>
-            <div class="step__num">01</div>
-            <h3 class="step__title">Understand</h3>
-            <p>I learn your business, your users, your challenges, and your goals before I write a line of code.</p>
-          </li>
-          <li class="step" data-step="02" data-reveal>
-            <div class="step__num">02</div>
-            <h3 class="step__title">Strategize</h3>
-            <p>I identify the right technology approach and define a practical, prioritized roadmap.</p>
-          </li>
-          <li class="step" data-step="03" data-reveal>
-            <div class="step__num">03</div>
-            <h3 class="step__title">Build</h3>
-            <p>I design and develop the solution using modern, dependable technologies.</p>
-          </li>
-          <li class="step" data-step="04" data-reveal>
-            <div class="step__num">04</div>
-            <h3 class="step__title">Scale</h3>
-            <p>I keep improving the product as your business grows and your needs evolve.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ===================== FOUNDER / WHO YOU'LL WORK WITH ===================== -->
-    <section class="section founder" id="about" aria-labelledby="founder-title">
-      <div class="container founder__grid">
-        <figure class="founder__photo" data-reveal>
-          <img src="docs/profile-cafe.jpg" alt="Saurabh Maurya" width="1066" height="1600" loading="lazy" decoding="async" />
-          <figcaption>Saurabh Maurya, founder</figcaption>
-        </figure>
-
-        <div class="founder__body">
-          <p class="eyebrow" data-reveal>Who you'll work with</p>
-          <h2 class="h2" id="founder-title" data-reveal>You work directly with the person building it.</h2>
-          <p class="founder__role" data-reveal>Saurabh Maurya, Lead AI Engineer and AI Architect</p>
-          <p class="founder__lead" data-reveal>
-            No account managers, no handoffs. You talk to the engineer who designs and
-            builds your solution, so nothing gets lost in translation.
-          </p>
-
-          <p class="founder__bio" data-reveal>
-            I've led AI and product builds as a Lead AI Engineer and AI Architect. I've shipped
-            AI agents, retrieval systems that answer from a company's own knowledge, and web and
-            mobile products used by real teams. I help business owners and product leaders cut
-            through the AI hype, choose the right approach, and ship technology that earns its keep.
-          </p>
-
-          <ul class="founder__do" data-reveal role="list">
-            <li>Build AI assistants and agents that automate real work, powered by OpenAI and Anthropic Claude.</li>
-            <li>Turn scattered company documents into a private AI that answers questions and cites its sources.</li>
-            <li>Ship fast, reliable web apps in React, Next.js, and TypeScript that stay solid as you scale.</li>
-            <li>Design and build mobile apps people actually keep using.</li>
-            <li>Give you an honest read on whether AI fits your business, before you commit any budget.</li>
-          </ul>
-
-          <ul class="founder__stats" data-reveal role="list">
-            <li><span class="num" data-count="7" data-suffix="+">7+</span><span class="lbl">Years building software</span></li>
-            <li><span class="num" data-count="15" data-suffix="+">15+</span><span class="lbl">Products shipped</span></li>
-            <li><span class="num" data-count="8" data-suffix="+">8+</span><span class="lbl">Industries served</span></li>
-          </ul>
-
-          <div class="founder__cta" data-reveal>
-            <a class="btn btn--primary magnetic" href="https://calendly.com/saurabh-maurya/30min">Book a free 30-minute call</a>
-            <p class="founder__reply">I read and reply to every message myself, usually within one business day.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================== WHY ME (bento) ===================== -->
-    <section class="section why" aria-labelledby="why-title">
-      <div class="container">
-        <div class="section__head">
-          <h2 class="h2" id="why-title" data-reveal>Technology with a business purpose.</h2>
-        </div>
-
-        <div class="bento">
-          <article class="bento__cell bento__cell--wide bento__cell--accent" data-reveal>
-            <h3>Business first</h3>
-            <p>I start with the problem, not the technology. Every decision maps back to a business outcome.</p>
-          </article>
-          <article class="bento__cell bento__cell--pop2" data-reveal>
-            <canvas class="bento__viz" id="why-viz" aria-hidden="true"></canvas>
-            <h3>Practical AI</h3>
-            <p>I focus on AI use cases that create measurable value.</p>
-          </article>
-          <article class="bento__cell" data-reveal>
-            <h3>Built to scale</h3>
-            <p>Solutions designed to evolve as your business grows.</p>
-          </article>
-          <article class="bento__cell bento__cell--tall bento__cell--pop" data-reveal>
-            <h3>End-to-end expertise</h3>
-            <p>From strategy and design through development and implementation, one accountable person.</p>
-          </article>
-          <article class="bento__cell bento__cell--wide" data-reveal>
-            <h3>Simple communication</h3>
-            <p>Complex technology explained in language everyone on your team can understand.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <!-- ===================== WORK / HOW COSTS COME DOWN ===================== -->
     <section class="section work" id="work" aria-labelledby="work-title">
       <div class="container">
@@ -545,6 +432,51 @@
           </div>
         </div>
         <a class="btn btn--primary magnetic" href="https://calendly.com/saurabh-maurya/30min">Book a free 30-minute call</a>
+      </div>
+    </section>
+
+    <!-- ===================== FOUNDER / WHO YOU'LL WORK WITH ===================== -->
+    <section class="section founder" id="about" aria-labelledby="founder-title">
+      <div class="container founder__grid">
+        <figure class="founder__photo" data-reveal>
+          <img src="docs/profile-portrait.jpg" alt="Portrait of Saurabh Maurya" width="640" height="800" loading="lazy" decoding="async" />
+          <figcaption>Saurabh Maurya</figcaption>
+        </figure>
+
+        <div class="founder__body">
+          <p class="eyebrow" data-reveal>Who you'll work with</p>
+          <h2 class="h2" id="founder-title" data-reveal>You work directly with the person building it.</h2>
+          <p class="founder__role" data-reveal>Saurabh Maurya, Lead AI Engineer and AI Architect</p>
+          <p class="founder__lead" data-reveal>
+            No account managers, no handoffs. You talk to the engineer who designs and
+            builds your solution, so nothing gets lost in translation.
+          </p>
+
+          <p class="founder__bio" data-reveal>
+            I've led AI and product builds as a Lead AI Engineer and AI Architect. I've shipped
+            AI agents, retrieval systems that answer from a company's own knowledge, and web and
+            mobile products used by real teams. I help CEOs, founders and CTOs cut through the AI hype, choose the right approach, and ship technology that earns its keep.
+          </p>
+
+          <ul class="founder__do" data-reveal role="list">
+            <li>Build AI assistants and agents that automate real work, powered by OpenAI and Anthropic Claude.</li>
+            <li>Turn scattered company documents into a private AI that answers questions and cites its sources.</li>
+            <li>Ship fast, reliable web apps in React, Next.js, and TypeScript that stay solid as you scale.</li>
+            <li>Design and build mobile apps people actually keep using.</li>
+            <li>Give you an honest read on whether AI fits your business, before you commit any budget.</li>
+          </ul>
+
+          <ul class="founder__stats" data-reveal role="list">
+            <li><span class="num" data-count="7" data-suffix="+">7+</span><span class="lbl">Years building software</span></li>
+            <li><span class="num" data-count="15" data-suffix="+">15+</span><span class="lbl">Products shipped</span></li>
+            <li><span class="num" data-count="8" data-suffix="+">8+</span><span class="lbl">Industries served</span></li>
+          </ul>
+
+          <div class="founder__cta" data-reveal>
+            <a class="btn btn--primary magnetic" href="https://calendly.com/saurabh-maurya/30min">Book a free 30-minute call</a>
+            <p class="founder__reply">I read and reply to every message myself, usually within one business day.</p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -609,18 +541,72 @@
       </div>
     </section>
 
-    <!-- ===================== SIGNATURE VISUAL ===================== -->
-    <section class="section signal" aria-labelledby="signal-title">
-      <div class="signal__stage">
-        <canvas class="signal__canvas" id="orb-canvas" aria-hidden="true"></canvas>
-        <div class="container signal__content">
-          <h2 class="h2 signal__title" id="signal-title" data-reveal>I turn business ideas into technology that grows.</h2>
-          <div class="signal__states" id="signal-states" aria-hidden="true">
-            <span class="is-active">Idea</span>
-            <span>Intelligence</span>
-            <span>Product</span>
-            <span>Growth</span>
+    <!-- ===================== APPROACH / HOW I WORK ===================== -->
+    <section class="section approach" id="approach" aria-labelledby="approach-title">
+      <div class="container approach__grid">
+        <div class="approach__aside">
+          <p class="eyebrow" data-reveal>How I work</p>
+          <h2 class="h2" id="approach-title" data-reveal>A clear path from idea to growth.</h2>
+          <div class="approach__progress" aria-hidden="true">
+            <span class="approach__progress-bar" id="approach-bar"></span>
           </div>
+          <p class="approach__now" aria-hidden="true"><span id="approach-now">01</span> / 04</p>
+        </div>
+
+        <ol class="steps" id="steps">
+          <li class="step" data-step="01" data-reveal>
+            <div class="step__num">01</div>
+            <h3 class="step__title">Understand</h3>
+            <p>I learn your business, your users, your challenges, and your goals before I write a line of code.</p>
+          </li>
+          <li class="step" data-step="02" data-reveal>
+            <div class="step__num">02</div>
+            <h3 class="step__title">Strategize</h3>
+            <p>I identify the right technology approach and define a practical, prioritized roadmap.</p>
+          </li>
+          <li class="step" data-step="03" data-reveal>
+            <div class="step__num">03</div>
+            <h3 class="step__title">Build</h3>
+            <p>I design and develop the solution using modern, dependable technologies.</p>
+          </li>
+          <li class="step" data-step="04" data-reveal>
+            <div class="step__num">04</div>
+            <h3 class="step__title">Scale</h3>
+            <p>I keep improving the product as your business grows and your needs evolve.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== WHY ME (bento) ===================== -->
+    <section class="section why" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2" id="why-title" data-reveal>Why leaders work with me.</h2>
+        </div>
+
+        <div class="bento">
+          <article class="bento__cell bento__cell--wide bento__cell--accent" data-reveal>
+            <h3>Business first</h3>
+            <p>I start with the problem, not the technology. Every decision maps back to a business outcome.</p>
+          </article>
+          <article class="bento__cell bento__cell--pop2" data-reveal>
+            <canvas class="bento__viz" id="why-viz" aria-hidden="true"></canvas>
+            <h3>Practical AI</h3>
+            <p>I focus on AI use cases that create measurable value.</p>
+          </article>
+          <article class="bento__cell" data-reveal>
+            <h3>Built to scale</h3>
+            <p>Solutions designed to evolve as your business grows.</p>
+          </article>
+          <article class="bento__cell bento__cell--tall bento__cell--pop" data-reveal>
+            <h3>End-to-end expertise</h3>
+            <p>From strategy and design through development and implementation, one accountable person.</p>
+          </article>
+          <article class="bento__cell bento__cell--wide" data-reveal>
+            <h3>Simple communication</h3>
+            <p>Complex technology explained in language everyone on your team can understand.</p>
+          </article>
         </div>
       </div>
     </section>
@@ -721,13 +707,14 @@
       </div>
     </section>
 
+
     <!-- ===================== FINAL CTA ===================== -->
     <section class="section cta" id="contact" aria-labelledby="cta-title">
       <div class="container cta__inner">
-        <h2 class="cta__title" id="cta-title" data-reveal>Have an idea? Let's build it.</h2>
+        <h2 class="cta__title" id="cta-title" data-reveal>Find out what your AI should cost.</h2>
         <p class="cta__sub" data-reveal>
-          Whether you're bringing down the cost of a live AI product, building a new one, or
-          modernizing an existing system, let's find the right approach for your business.
+          Bring your AI product and your questions. In 30 minutes you get an honest read on
+          where the costs and risks are, and whether I can help.
         </p>
         <div class="cta__actions" data-reveal>
           <a class="btn btn--primary btn--lg magnetic" href="https://calendly.com/saurabh-maurya/30min">Book a free 30-minute call →</a>
