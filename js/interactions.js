@@ -23,23 +23,6 @@
 
   if (reduce) return; // motion physics disabled under reduced motion
 
-  /* ---------------- Hero photo parallax (pointer + touch) ---------------- */
-  var heroPhoto = document.querySelector(".hero__photo");
-  if (heroPhoto) {
-    var tX = 0, tY = 0, tR = 0, cX = 0, cY = 0, cR = 0, running = false;
-    function step() {
-      cX += (tX - cX) * 0.09; cY += (tY - cY) * 0.09; cR += (tR - cR) * 0.09;
-      heroPhoto.style.transform = "translate(" + cX.toFixed(2) + "px," + cY.toFixed(2) + "px) rotate(" + cR.toFixed(2) + "deg)";
-      if (Math.abs(tX - cX) > 0.15 || Math.abs(tY - cY) > 0.15 || Math.abs(tR - cR) > 0.04) requestAnimationFrame(step);
-      else running = false;
-    }
-    window.addEventListener("pointermove", function (e) {
-      var nx = e.clientX / window.innerWidth - 0.5, ny = e.clientY / window.innerHeight - 0.5;
-      tX = nx * -18; tY = ny * -14; tR = nx * 2.4 - 2; /* -2deg resting tilt */
-      if (!running) { running = true; requestAnimationFrame(step); }
-    }, { passive: true });
-  }
-
   // Magnetic pull only on devices with a fine pointer (mouse/trackpad).
   if (!window.matchMedia("(pointer: fine)").matches) return;
 

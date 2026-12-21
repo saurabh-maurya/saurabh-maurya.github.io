@@ -171,14 +171,14 @@
 
       <nav class="nav__links" aria-label="Primary">
         <a href="#who">Who it's for</a>
-        <a href="#services">Services</a>
         <a href="#work">Method</a>
+        <a href="#services">Services</a>
         <a href="#about">About</a>
         <a href="#faq">FAQ</a>
       </nav>
 
       <div class="nav__actions">
-        <a class="btn btn--primary btn--sm magnetic" href="https://calendly.com/saurabh-maurya/30min" aria-label="Book a free 30-minute call"><span class="cta-full">Book a free 30-minute call</span><span class="cta-short">Book a free call</span></a>
+        <a class="btn btn--primary btn--sm" href="https://calendly.com/saurabh-maurya/30min" aria-label="Book a free 30-minute call"><span class="cta-full">Book a free 30-minute call</span><span class="cta-short">Book a free call</span></a>
         <button class="nav__burger" id="nav-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
           <span></span><span></span>
         </button>
@@ -190,11 +190,10 @@
   <div class="mobile-menu" id="mobile-menu" hidden>
     <nav class="mobile-menu__nav" aria-label="Mobile">
       <a href="#who">Who it's for</a>
+      <a href="#call">The free call</a>
+      <a href="#work">Method</a>
       <a href="#services">Services</a>
-      <a href="#approach">Approach</a>
       <a href="#about">About</a>
-      <a href="#work">Work</a>
-      <a href="#technology">Technology</a>
       <a href="#faq">FAQ</a>
       <a class="btn btn--primary" href="https://calendly.com/saurabh-maurya/30min">Book a free 30-minute call</a>
     </nav>
@@ -222,13 +221,13 @@
           </p>
 
           <div class="hero__cta" data-reveal>
-            <a class="btn btn--primary magnetic" href="https://calendly.com/saurabh-maurya/30min">Book a free 30-minute call</a>
-            <a class="btn btn--ghost magnetic" href="#services">Explore my services</a>
+            <a class="btn btn--primary" href="https://calendly.com/saurabh-maurya/30min">Book a free 30-minute call</a>
+            <a class="btn btn--ghost" href="#work">See how I cut AI costs</a>
           </div>
 
-          <p class="hero__flow">
-            <span>For CEOs</span><i aria-hidden="true"></i><span>Founders</span><i aria-hidden="true"></i><span>CTOs</span>
-          </p>
+          <ul class="hero__assure" role="list" data-reveal>
+            <li>Free, 30 minutes</li><li>No obligation</li><li>NDA on request</li>
+          </ul>
         </div>
 
         <figure class="hero__photo" data-reveal>
@@ -292,121 +291,29 @@
             <p class="aud__get"><span>What you get</span>The right model for each task, plus caching, monitoring and infrastructure that can grow, set up by the engineer who builds it.</p>
           </article>
         </div>
-        <p class="aud__cta" data-reveal>Sound familiar? <a class="btn btn--primary magnetic" href="https://calendly.com/saurabh-maurya/30min">Book a free 30-minute call</a></p>
+        <p class="aud__cta" data-reveal>Sound familiar? <a class="btn btn--primary" href="https://calendly.com/saurabh-maurya/30min">Book a free 30-minute call</a></p>
       </div>
     </section>
 
-    <!-- ===================== SERVICES ===================== -->
-    <section class="section services" id="services" aria-labelledby="services-title">
-      <div class="container">
-        <div class="section__head">
-          <p class="eyebrow" data-reveal>What I do</p>
-          <h2 class="h2" id="services-title" data-reveal>Lower AI costs first. Everything else when you need it.</h2>
+    <!-- ===================== FIRST CALL ===================== -->
+    <section class="section call" id="call" aria-labelledby="call-title">
+      <div class="container call__grid">
+        <div>
+          <p class="eyebrow" data-reveal>The free call</p>
+          <h2 class="h2" id="call-title" data-reveal>Leave the first call knowing more than when you joined.</h2>
+          <p class="call__note" data-reveal>30 minutes, on video. No obligation.</p>
+          <a class="btn btn--primary" href="https://calendly.com/saurabh-maurya/30min" data-reveal>Book a free 30-minute call</a>
         </div>
-
-        <div class="svc" role="list">
-          <article class="svc__row svc__row--lead" role="listitem" data-reveal>
-            <div class="svc__num">01</div>
-            <div class="svc__main">
-              <h3 class="svc__name"><a href="ai-cost-optimization.html">AI Cost &amp; Infrastructure</a></h3>
-              <p class="svc__line">Know what your AI costs, then bring it down.</p>
-            </div>
-            <p class="svc__desc">I find where your AI spend goes, choose the right model for each task, and set up caching, monitoring and infrastructure that can grow.</p>
-            <ul class="svc__tags" role="list">
-              <li>Cost audit</li><li>Model routing</li><li>Caching</li>
-              <li>Monitoring</li><li>Scaling</li>
-            </ul>
-            <span class="svc__arrow" aria-hidden="true">→</span>
-          </article>
-
-          <article class="svc__row" role="listitem" data-reveal>
-            <div class="svc__num">02</div>
-            <div class="svc__main">
-              <h3 class="svc__name"><a href="ai-consulting.html">AI Consulting &amp; Solutions</a></h3>
-              <p class="svc__line">Make AI work for your business.</p>
-            </div>
-            <p class="svc__desc">I help you find where AI creates real value, then build it responsibly.</p>
-            <ul class="svc__tags" role="list">
-              <li>AI strategy</li><li>Intelligent automation</li><li>AI assistants</li>
-              <li>Knowledge systems</li><li>AI-powered products</li><li>AI integration</li>
-            </ul>
-            <span class="svc__arrow" aria-hidden="true">→</span>
-          </article>
-
-          <article class="svc__row" role="listitem" data-reveal>
-            <div class="svc__num">03</div>
-            <div class="svc__main">
-              <h3 class="svc__name">Web Application Development</h3>
-              <p class="svc__line">Build digital experiences that scale.</p>
-            </div>
-            <p class="svc__desc">Modern web applications designed around your business and your customers.</p>
-            <ul class="svc__tags" role="list">
-              <li>Business platforms</li><li>SaaS products</li><li>Customer portals</li>
-              <li>Enterprise apps</li><li>API integrations</li>
-            </ul>
-            <span class="svc__arrow" aria-hidden="true">→</span>
-          </article>
-
-          <article class="svc__row" role="listitem" data-reveal>
-            <div class="svc__num">04</div>
-            <div class="svc__main">
-              <h3 class="svc__name">Mobile App Development</h3>
-              <p class="svc__line">Turn ideas into experiences people use.</p>
-            </div>
-            <p class="svc__desc">Reliable, intuitive, and scalable apps for iOS, Android, and cross-platform.</p>
-            <ul class="svc__tags" role="list">
-              <li>Customer apps</li><li>Business apps</li><li>Workforce apps</li>
-              <li>Digital products</li><li>Mobile-first experiences</li>
-            </ul>
-            <span class="svc__arrow" aria-hidden="true">→</span>
-          </article>
-
-          <article class="svc__row" role="listitem" data-reveal>
-            <div class="svc__num">05</div>
-            <div class="svc__main">
-              <h3 class="svc__name">System Architecture Design</h3>
-              <p class="svc__line">Design systems built to last and scale.</p>
-            </div>
-            <p class="svc__desc">Architect resilient, scalable systems with the right structure, data flow, and trade-offs from day one.</p>
-            <ul class="svc__tags" role="list">
-              <li>System design</li><li>Scalable architecture</li><li>Cloud &amp; infrastructure</li>
-              <li>Data modelling</li><li>Microservices</li><li>Technical blueprints</li>
-            </ul>
-            <span class="svc__arrow" aria-hidden="true">→</span>
-          </article>
-
-          <article class="svc__row" role="listitem" data-reveal>
-            <div class="svc__num">06</div>
-            <div class="svc__main">
-              <h3 class="svc__name">Technology Consulting</h3>
-              <p class="svc__line">Make better technology decisions.</p>
-            </div>
-            <p class="svc__desc">Choose the right architecture, tools, platforms, and delivery approach.</p>
-            <ul class="svc__tags" role="list">
-              <li>Architecture</li><li>Platform strategy</li><li>Modernization</li>
-              <li>Delivery approach</li><li>Automation</li>
-            </ul>
-            <span class="svc__arrow" aria-hidden="true">→</span>
-          </article>
-
-          <article class="svc__row" role="listitem" data-reveal>
-            <div class="svc__num">07</div>
-            <div class="svc__main">
-              <h3 class="svc__name">AI Code Rescue &amp; Cleanup</h3>
-              <p class="svc__line">Fix the gaps AI-written code leaves behind.</p>
-            </div>
-            <p class="svc__desc">I fix, complete, and harden AI-generated code — closing the gaps, unblocking stalled builds, and making it production-ready.</p>
-            <ul class="svc__tags" role="list">
-              <li>AI code review</li><li>Bug &amp; gap fixes</li><li>Refactoring</li>
-              <li>Security hardening</li><li>Test coverage</li><li>Production readiness</li>
-            </ul>
-            <span class="svc__arrow" aria-hidden="true">→</span>
-          </article>
-        </div>
+        <ol class="call__list" role="list">
+          <li data-reveal><span>01</span>A first read on where your AI spend is likely going.</li>
+          <li data-reveal><span>02</span>The places where model choice, caching or monitoring could help most.</li>
+          <li data-reveal><span>03</span>An honest answer on whether I can help, or whether you need something else.</li>
+        </ol>
       </div>
     </section>
 
     <!-- ===================== WORK / HOW COSTS COME DOWN ===================== -->
+    <span id="approach" aria-hidden="true"></span>
     <section class="section work" id="work" aria-labelledby="work-title">
       <div class="container">
         <div class="section__head">
@@ -432,7 +339,62 @@
             <p>I build infrastructure that can grow with your product.</p>
           </div>
         </div>
-        <a class="btn btn--primary magnetic" href="https://calendly.com/saurabh-maurya/30min">Book a free 30-minute call</a>
+        
+      </div>
+    </section>
+
+    <!-- ===================== SERVICES ===================== -->
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow" data-reveal>What I do</p>
+          <h2 class="h2" id="services-title" data-reveal>Lower AI costs first. Everything else when you need it.</h2>
+        </div>
+        <div class="svc" role="list">
+          <article class="svc__row svc__row--lead" role="listitem" data-reveal>
+            <div class="svc__num">01</div>
+            <div class="svc__main">
+              <h3 class="svc__name"><a href="ai-cost-optimization.html">AI Cost &amp; Infrastructure</a></h3>
+              <p class="svc__line">Know what your AI costs, then bring it down.</p>
+            </div>
+            <p class="svc__desc">I find where your AI spend goes, choose the right model for each task, and set up caching, monitoring and infrastructure that can grow.</p>
+            <ul class="svc__tags" role="list">
+              <li>Cost audit</li><li>Model routing</li><li>Caching</li>
+              <li>Monitoring</li><li>Scaling</li>
+            </ul>
+            <span class="svc__arrow" aria-hidden="true">→</span>
+          </article>
+        </div>
+        <div class="also">
+          <h3 class="also__title" data-reveal>I also help with</h3>
+          <ul class="also__list" role="list">
+            <li data-reveal><h4><a href="ai-consulting.html">AI Consulting &amp; Solutions</a></h4><p>I help you find where AI creates real value, then build it responsibly.</p></li>
+            <li data-reveal><h4>Web Application Development</h4><p>Modern web applications designed around your business and your customers.</p></li>
+            <li data-reveal><h4>Mobile App Development</h4><p>Reliable, intuitive, and scalable apps for iOS, Android, and cross-platform.</p></li>
+            <li data-reveal><h4>System Architecture Design</h4><p>Architect resilient, scalable systems with the right structure, data flow, and trade-offs from day one.</p></li>
+            <li data-reveal><h4>Technology Consulting</h4><p>Choose the right architecture, tools, platforms, and delivery approach.</p></li>
+            <li data-reveal><h4>AI Code Rescue &amp; Cleanup</h4><p>I fix, complete, and harden AI-generated code — closing the gaps, unblocking stalled builds, and making it production-ready.</p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SAFE TO SAY YES ===================== -->
+    <span id="technology" aria-hidden="true"></span>
+    <section class="section safe" id="trust" aria-labelledby="safe-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow" data-reveal>For your CTO</p>
+          <h2 class="h2" id="safe-title" data-reveal>Safe to say yes.</h2>
+        </div>
+        <ul class="safe__grid" role="list">
+          <li data-reveal><h3>You own everything</h3><p>All code, accounts and intellectual property are yours from day one.</p></li>
+          <li data-reveal><h3>Your data stays yours</h3><p>Your data stays with you, and an NDA is available on request.</p></li>
+          <li data-reveal><h3>Works with what you have</h3><p>I usually improve and connect your existing systems rather than replacing them.</p></li>
+          <li data-reveal><h3>No surprise invoices</h3><p>The work and the price are agreed up front, in writing, before anything starts.</p></li>
+          <li data-reveal><h3>Direct access</h3><p>You talk to the engineer who designs and builds the solution. No account managers, no handoffs.</p></li>
+          <li data-reveal><h3>A proven stack</h3><p>OpenAI, Anthropic Claude, LangGraph, LangChain, RAG, Python, FastAPI, PostgreSQL and Redis.</p></li>
+        </ul>
       </div>
     </section>
 
@@ -474,7 +436,7 @@
           </ul>
 
           <div class="founder__cta" data-reveal>
-            <a class="btn btn--primary magnetic" href="https://calendly.com/saurabh-maurya/30min">Book a free 30-minute call</a>
+            <a class="btn btn--primary" href="https://calendly.com/saurabh-maurya/30min">Book a free 30-minute call</a>
             <p class="founder__reply"><a href="about.html">More about me</a><br />I read and reply to every message myself, usually within one business day.</p>
           </div>
         </div>
@@ -542,131 +504,6 @@
       </div>
     </section>
 
-    <!-- ===================== APPROACH / HOW I WORK ===================== -->
-    <section class="section approach" id="approach" aria-labelledby="approach-title">
-      <div class="container approach__grid">
-        <div class="approach__aside">
-          <p class="eyebrow" data-reveal>How I work</p>
-          <h2 class="h2" id="approach-title" data-reveal>A clear path from idea to growth.</h2>
-          <div class="approach__progress" aria-hidden="true">
-            <span class="approach__progress-bar" id="approach-bar"></span>
-          </div>
-          <p class="approach__now" aria-hidden="true"><span id="approach-now">01</span> / 04</p>
-        </div>
-
-        <ol class="steps" id="steps">
-          <li class="step" data-step="01" data-reveal>
-            <div class="step__num">01</div>
-            <h3 class="step__title">Understand</h3>
-            <p>I learn your business, your users, your challenges, and your goals before I write a line of code.</p>
-          </li>
-          <li class="step" data-step="02" data-reveal>
-            <div class="step__num">02</div>
-            <h3 class="step__title">Strategize</h3>
-            <p>I identify the right technology approach and define a practical, prioritized roadmap.</p>
-          </li>
-          <li class="step" data-step="03" data-reveal>
-            <div class="step__num">03</div>
-            <h3 class="step__title">Build</h3>
-            <p>I design and develop the solution using modern, dependable technologies.</p>
-          </li>
-          <li class="step" data-step="04" data-reveal>
-            <div class="step__num">04</div>
-            <h3 class="step__title">Scale</h3>
-            <p>I keep improving the product as your business grows and your needs evolve.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ===================== WHY ME (bento) ===================== -->
-    <section class="section why" aria-labelledby="why-title">
-      <div class="container">
-        <div class="section__head">
-          <h2 class="h2" id="why-title" data-reveal>Why leaders work with me.</h2>
-        </div>
-
-        <div class="bento">
-          <article class="bento__cell bento__cell--wide bento__cell--accent" data-reveal>
-            <h3>Business first</h3>
-            <p>I start with the problem, not the technology. Every decision maps back to a business outcome.</p>
-          </article>
-          <article class="bento__cell bento__cell--pop2" data-reveal>
-            <canvas class="bento__viz" id="why-viz" aria-hidden="true"></canvas>
-            <h3>Practical AI</h3>
-            <p>I focus on AI use cases that create measurable value.</p>
-          </article>
-          <article class="bento__cell" data-reveal>
-            <h3>Built to scale</h3>
-            <p>Solutions designed to evolve as your business grows.</p>
-          </article>
-          <article class="bento__cell bento__cell--tall bento__cell--pop" data-reveal>
-            <h3>End-to-end expertise</h3>
-            <p>From strategy and design through development and implementation, one accountable person.</p>
-          </article>
-          <article class="bento__cell bento__cell--wide" data-reveal>
-            <h3>Simple communication</h3>
-            <p>Complex technology explained in language everyone on your team can understand.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================== TECHNOLOGY ===================== -->
-    <section class="section tech" id="technology" aria-labelledby="tech-title">
-      <div class="container">
-        <div class="section__head">
-          <h2 class="h2" id="tech-title" data-reveal>Built with modern, proven technology.</h2>
-          <p class="tech__intro" data-reveal>The tools behind the work. Recognizable names, chosen to fit the job, not to chase trends.</p>
-        </div>
-
-        <div class="tech__grid">
-          <div class="tech__col" data-reveal>
-            <h3>AI &amp; Machine Learning</h3>
-            <ul class="tech__chips" role="list">
-              <li>OpenAI</li><li>Anthropic Claude</li><li>LangGraph</li><li>LangChain</li>
-              <li>RAG</li><li>Vector search</li><li>Python</li><li>FastAPI</li>
-            </ul>
-          </div>
-          <div class="tech__col" data-reveal>
-            <h3>Web</h3>
-            <ul class="tech__chips" role="list">
-              <li>React</li><li>Next.js</li><li>TypeScript</li><li>Node.js</li><li>Tailwind CSS</li><li>Framer Motion</li>
-            </ul>
-          </div>
-          <div class="tech__col" data-reveal>
-            <h3>Mobile</h3>
-            <ul class="tech__chips" role="list">
-              <li>React Native</li><li>iOS</li><li>Android</li><li>Cross-platform</li>
-            </ul>
-          </div>
-          <div class="tech__col" data-reveal>
-            <h3>Data &amp; Cloud</h3>
-            <ul class="tech__chips" role="list">
-              <li>PostgreSQL</li><li>Redis</li><li>Vector databases</li><li>REST APIs</li><li>Cloud platforms</li>
-            </ul>
-          </div>
-          <div class="tech__col" data-reveal>
-            <h3>Design</h3>
-            <ul class="tech__chips" role="list">
-              <li>Figma</li><li>Design systems</li><li>Accessibility (WCAG)</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="marquee" aria-hidden="true">
-        <div class="marquee__track">
-          <span>React</span><i>◇</i><span>Next.js</span><i>◇</i><span>TypeScript</span><i>◇</i><span>Python</span><i>◇</i>
-          <span>LangGraph</span><i>◇</i><span>Claude</span><i>◇</i><span>OpenAI</span><i>◇</i><span>RAG</span><i>◇</i>
-          <span>FastAPI</span><i>◇</i><span>PostgreSQL</span><i>◇</i><span>React Native</span><i>◇</i><span>Figma</span><i>◇</i>
-          <span>React</span><i>◇</i><span>Next.js</span><i>◇</i><span>TypeScript</span><i>◇</i><span>Python</span><i>◇</i>
-          <span>LangGraph</span><i>◇</i><span>Claude</span><i>◇</i><span>OpenAI</span><i>◇</i><span>RAG</span><i>◇</i>
-          <span>FastAPI</span><i>◇</i><span>PostgreSQL</span><i>◇</i><span>React Native</span><i>◇</i><span>Figma</span><i>◇</i>
-        </div>
-      </div>
-    </section>
-
     <!-- ===================== FAQ (objection handling) ===================== -->
     <section class="section faq" id="faq" aria-labelledby="faq-title">
       <div class="container faq__grid">
@@ -718,7 +555,7 @@
           where the costs and risks are, and whether I can help.
         </p>
         <div class="cta__actions" data-reveal>
-          <a class="btn btn--primary btn--lg magnetic" href="https://calendly.com/saurabh-maurya/30min">Book a free 30-minute call →</a>
+          <a class="btn btn--primary btn--lg" href="https://calendly.com/saurabh-maurya/30min">Book a free 30-minute call →</a>
           <p class="cta__write">Prefer to write?<br /><a href="mailto:hello@mauryasaurabh.com">hello@mauryasaurabh.com</a></p>
         </div>
 
@@ -754,7 +591,7 @@
         <h3>Company</h3>
         <a href="about.html">About Saurabh</a>
         <a href="#work">Work</a>
-        <a href="#approach">Approach</a>
+        <a href="#trust">For your CTO</a>
         <a href="#contact">Contact</a>
       </nav>
 
