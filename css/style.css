@@ -1229,3 +1229,10 @@ a.client__card:hover .client__go { transform: translate(2px, -2px); }
 .client--logo .client__card { justify-content: center; align-items: center; padding: 1rem 1.2rem; }
 .client__logo { display: block; width: auto; height: auto; max-width: 100%; max-height: 40px; object-fit: contain; }
 @media (max-width: 900px) { .client--logo .client__card { align-items: center; } .client__logo { max-height: 34px; } }
+/* Client marks: real logo icons in place of the initials badge */
+.client__mark { flex: none; width: 44px; height: 44px; display: grid; place-items: center; }
+.client__mark img { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
+.client__mark--dark { background: var(--ink); padding: 8px; }
+.client__mark--vakil { border-radius: 10px; background: linear-gradient(135deg, #C9A84C, #A07830); color: #0F172A; padding: 10px; }
+.client__mark--vakil svg { width: 100%; height: 100%; }
+.client--logo a.client__card { padding-right: 2.2rem; }
