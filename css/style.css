@@ -1226,3 +1226,6 @@ a.client__card:hover .client__go { transform: translate(2px, -2px); }
 @media (max-width: 900px) {
   .client__card { flex-direction: column; align-items: flex-start; gap: 0.6rem; padding: 0.9rem 1.8rem 0.9rem 0.9rem; }
 }
+.client--logo .client__card { justify-content: center; align-items: center; padding: 1rem 1.2rem; }
+.client__logo { display: block; width: auto; height: auto; max-width: 100%; max-height: 40px; object-fit: contain; }
+@media (max-width: 900px) { .client--logo .client__card { align-items: center; } .client__logo { max-height: 34px; } }
